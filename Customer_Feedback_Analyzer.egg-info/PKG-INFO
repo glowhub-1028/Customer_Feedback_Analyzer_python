@@ -1,7 +1,7 @@
 Metadata-Version: 2.4
 Name: Customer_Feedback_Analyzer
 Version: 0.1
-Author: beniaminenahid
+Author: echo engineer
 Requires-Dist: datasets
 Requires-Dist: transformers
 Requires-Dist: torch

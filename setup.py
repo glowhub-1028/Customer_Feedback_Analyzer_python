@@ -9,7 +9,7 @@ requirements = [req for req in requirements if not req.startswith('-e') and req.
 setup(
     name="Customer_Feedback_Analyzer",
     version="0.1",
-    author="beniaminenahid",
+    author="echo engineer",
     packages=find_packages(),
     install_requires=requirements,
 )

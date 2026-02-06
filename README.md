@@ -5,7 +5,7 @@
 An enterprise-grade solution that automatically analyzes customer feedback to extract actionable business insights. Built with state-of-the-art BERT neural networks for multi-dimensional feedback understanding.
 
 ## **Live Demo**
-**Try the application now:** [https://huggingface.co/spaces/beniamine3155/customer-feedback-analyzer](https://huggingface.co/spaces/beniamine3155/customer-feedback-analyzer)
+**Try the application now:** [https://huggingface.co/spaces/glow-1028/customer-feedback-analyzer](https://huggingface.co/spaces/glow-1028/customer-feedback-analyzer)
 
 ![Customer Feedback Analyzer Interface](ui.png)
 
@@ -47,8 +47,8 @@ Python 3.8+
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/beniamine3155/Customer_Feedback_Analyzer.git
-cd Customer_Feedback_Analyzer
+git clone https://github.com/glowhub-1028/Customer_Feedback_Analyzer_python.git
+cd Customer_Feedback_Analyzer_python
 ```
 
 2. **Create virtual environment**
